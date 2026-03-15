@@ -1,0 +1,8 @@
+Number of As: 3
+Number of Bs: 1
+Number of Cs: 1
+Number of Ds: 1
+Number of Fs: 1
+The high score was: 100
+The low score was: 52
+The avg score is: 80.85714285714286
